@@ -4,7 +4,7 @@ Olá! Eu sou João Guilherme, **Técnico em Informática** pelo **CTA - Centro d
 
 ## Sobre mim
 
-- :snake: **Linguagens principais:** Python
+- :snake: **Linguagem principail:** Python
 - :lock: **Áreas de interesse:** Cibersegurança, automação de segurança, análise forense, e exploração de vulnerabilidades.
 - :mortar_board: **Formação:** Técnico em Informática (CTA) e atualmente cursando Engenharia de Software (Bacharelado).
 - :book: **Objetivo:** Criar soluções inovadoras para melhorar a segurança digital e contribuir para um ambiente digital mais seguro.
