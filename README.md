@@ -23,8 +23,7 @@ Se você tem interesse em segurança e gostaria de colaborar em projetos ou disc
 ## Tecnologias que uso
 
 - **Python** para automação, análise de segurança e criação de ferramentas.
-- **OpenSSL** e **Cryptography** para trabalhar com criptografia.
-- **Metasploit**, **Nmap**, e outras ferramentas de segurança para integrar com Python.
+- ***Cryptography** para trabalhar com criptografia.
 - **Django** e **Flask** para desenvolver aplicações web seguras.
 
 ## Contato
