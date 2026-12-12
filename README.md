@@ -1,37 +1,47 @@
-# Bem-vindo ao meu GitHub! :snake: :lock:
+# Olá, eu sou o João Guilherme 👋
 
-Olá! Eu sou João Guilherme, **Técnico em Informática** pelo **CTA - Centro de Tecnologia Aplicada** e atualmente estou cursando **Engenharia de Software** (Bacharelado). Tenho uma paixão por **programação em Python** com foco em **segurança da informação**. Neste repositório, você encontrará projetos relacionados a **cibersegurança**, **automação** e **desenvolvimento de software seguro**.
+**Analista de Segurança | Resposta a Incidentes (CSIRT) | SOC | SIEM Wazuh & Elastic | Automação com Python | CIS Controls**
 
-## Sobre mim
+Atuo como **Incident Handler** em um CSIRT, fazendo triagem, análise e tratamento de incidentes de segurança. No dia a dia trabalho com SIEM, análise de logs, IPS e gestão de chamados, e uso Python para automatizar as partes repetitivas do processo de resposta. Estou cursando **Análise e Desenvolvimento de Sistemas** e me preparando para atuar em **SOC/CSIRT** no mercado privado.
 
-- :snake: **Linguagem principail:** Python
-- :lock: **Áreas de interesse:** Cibersegurança, automação de segurança, análise forense, e exploração de vulnerabilidades.
-- :mortar_board: **Formação:** Técnico em Informática (CTA) e atualmente cursando Engenharia de Software (Bacharelado).
-- :book: **Objetivo:** Criar soluções inovadoras para melhorar a segurança digital e contribuir para um ambiente digital mais seguro.
+## 🛡️ O que eu faço
 
-## Projetos em destaque
+- **Monitoramento e resposta a incidentes:** triagem de alertas, investigação, contenção e acompanhamento até o encerramento.
+- **SIEM e análise de logs:** Wazuh e Elasticsearch para correlacionar eventos e investigar atividades suspeitas.
+- **Prevenção de intrusão:** análise de eventos de IPS (Trellix).
+- **Automação com Python:** ferramentas internas para agilizar notificação de incidentes e distribuição de demandas entre analistas.
+- **Compliance:** apoio em auditorias baseadas nos **CIS Controls**.
+- **Infraestrutura:** DNS com Pi-hole e Cloudflare, Docker, Linux.
+- **Gestão de chamados:** GLPI.
 
-Aqui estão alguns dos projetos que estou desenvolvendo:
+## 🧰 Tecnologias
 
-1. **[cripto](link-do-repositorio)** - Uma ferramenta para criptografar mensagens unasdo criptografia simétrica.
-2. **[port scan](link-do-repositorio)** - Um scanner simples para encontrar portas abertas.
+![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571?style=flat)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
+![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=flat&logo=pihole&logoColor=white)
+![GLPI](https://img.shields.io/badge/GLPI-ITSM-1F5F8B?style=flat)
 
-## Como colaborar
+## 📂 Projetos em destaque
 
-Se você tem interesse em segurança e gostaria de colaborar em projetos ou discutir ideias, fique à vontade para abrir uma *issue* ou criar um *pull request*. Estou sempre aberto a feedback e novas ideias!
+| Projeto | O que faz |
+|---|---|
+| [Port-Scan-Multithread](https://github.com/jgbarreiros/Port-Scan-Multithread) | Scanner de portas TCP em Python com multithreading e identificação de serviços comuns. |
+| [Cripto](https://github.com/jgbarreiros/Cripto) | App com interface gráfica para criptografar e descriptografar mensagens com criptografia simétrica (Fernet). |
+| [Gerador-de-senhas-seguras](https://github.com/jgbarreiros/Gerador-de-senhas-seguras) | Gerador de senhas aleatórias de 20 caracteres pelo terminal. |
+| [Kurumin-Web-browser](https://github.com/jgbarreiros/Kurumin-Web-browser) | Navegador web em Python/PyQt5, TCC do curso técnico. |
 
-## Tecnologias que uso
+## 🎓 Formação e certificados
 
-- **Python** para automação, análise de segurança e criação de ferramentas.
-- ***Cryptography** para trabalhar com criptografia.
-- **Django** e **Flask** para desenvolver aplicações web seguras.
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, UNICIVE (em andamento)
+- **Técnico em Informática**
+- **Enap:** CIS Controls, Segurança da Informação, Python
+- **ACADI-TI:** Ethical Hacking Essentials (EHE), Network Defense Essentials (NDE), Explorando o ambiente web
+- **Desec Security:** Introdução ao Pentest
 
-## Contato
+## 📫 Contato
 
-Você pode me encontrar no [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-guilherme-fonseca-barreiros-506b62213?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) ou me mandar uma mensagem direta por aqui.
-
-Estou sempre disposto a aprender mais e compartilhar conhecimentos sobre cibersegurança e Python.
-
----
-
-🚀 **Vamos codar e tornar o mundo digital mais seguro!**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jo%C3%A3o-guilherme-fonseca-barreiros-506b62213)
