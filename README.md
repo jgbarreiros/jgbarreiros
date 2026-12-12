@@ -29,6 +29,7 @@ Atuo como **Incident Handler** em um CSIRT, fazendo triagem, análise e tratamen
 
 | Projeto | O que faz |
 |---|---|
+| [distribuidor-relatorios](https://github.com/jgbarreiros/distribuidor-relatorios) | Ferramenta para CSIRT: cifra relatórios com a chave pública de cada responsável (AES-256-GCM + ECDH/RSA), envia por e-mail com TLS e registra tudo em auditoria. Python + Streamlit, com testes. |
 | [Port-Scan-Multithread](https://github.com/jgbarreiros/Port-Scan-Multithread) | Scanner de portas TCP em Python com multithreading e identificação de serviços comuns. |
 | [Cripto](https://github.com/jgbarreiros/Cripto) | App com interface gráfica para criptografar e descriptografar mensagens com criptografia simétrica (Fernet). |
 | [Gerador-de-senhas-seguras](https://github.com/jgbarreiros/Gerador-de-senhas-seguras) | Gerador de senhas aleatórias de 20 caracteres pelo terminal. |
