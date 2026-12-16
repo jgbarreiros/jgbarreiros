@@ -9,8 +9,10 @@ Atuo como **Incident Handler** em um CSIRT, fazendo triagem, análise e tratamen
 - **Monitoramento e resposta a incidentes:** triagem de alertas, investigação, contenção e acompanhamento até o encerramento.
 - **SIEM e análise de logs:** Wazuh e Elasticsearch para correlacionar eventos e investigar atividades suspeitas.
 - **Prevenção de intrusão:** análise de eventos de IPS (Trellix).
+- **Monitoramento de infraestrutura:** Zabbix para alertas de disponibilidade e Grafana para dashboards.
 - **Automação com Python:** ferramentas internas para agilizar notificação de incidentes e distribuição de demandas entre analistas.
 - **Compliance:** apoio em auditorias baseadas nos **CIS Controls**.
+- **Frameworks:** NIST SP 800-61 (ciclo de resposta a incidentes), MITRE ATT&CK e LGPD.
 - **Infraestrutura:** DNS com Pi-hole e Cloudflare, Docker, Linux.
 - **Gestão de chamados:** GLPI.
 
@@ -18,6 +20,8 @@ Atuo como **Incident Handler** em um CSIRT, fazendo triagem, análise e tratamen
 
 ![Wazuh](https://img.shields.io/badge/Wazuh-SIEM-005571?style=flat)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat&logo=zabbix&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
